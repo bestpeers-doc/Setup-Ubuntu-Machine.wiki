@@ -6,4 +6,9 @@ Go to https://ubuntu.com/download/desktop and download Ubuntu 20.04.x.x LTS
 
 ### Create bootable usb and configure ubuntu
 Go to https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview and follow instructions.
-Install and configure ubuntu with newly created USB drive.
+
+### Install and configure ubuntu with newly created USB drive
+* Insert usb to the system which you want to configure and restart system.
+* At the restart time select USB as boot device, By pressing appropriate key (Most cases : Tab / F9 / DELETE).
+* Click `install Ubuntu` button once ask and then follow instruction.
+
