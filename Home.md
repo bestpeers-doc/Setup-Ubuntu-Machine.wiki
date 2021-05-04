@@ -12,3 +12,10 @@ Go to https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview and 
 * At the restart time select USB as boot device, By pressing appropriate key (Most cases : Tab / F9 / DELETE).
 * Click `install Ubuntu` button once ask and then follow instruction.
 
+### Update System
+Run below two commands from terminal to update system.
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
